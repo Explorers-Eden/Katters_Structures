@@ -32,8 +32,8 @@
     "item.kattersstructures.rusta_random_totem.name": "Rusta's Random Totem",
     "item.kattersstructures.rusta_random_totem.lore_1": "Revives the player with an",
     "item.kattersstructures.rusta_random_totem.lore_2": "additional random effect.",
-    "item.kattersstructures.rusta_present_1": "a Present?",
-    "item.kattersstructures.rusta_present_2": "a Present!",
+    "item.kattersstructures.rusta_present_1": "Ein Geschenk?",
+    "item.kattersstructures.rusta_present_2": "Ein Geschenk!",
     "blocks.kattersstructures.raj_rod.name": "Raj's Lightning Rod holder",
     "blocks.kattersstructures.raj_rod.lore_1": "Place this holder and give it a \"Raj's Lightning Rod\"",
     "blocks.kattersstructures.raj_rod.lore_2": "to periodically spawn Lightnings around it",
@@ -154,7 +154,7 @@
     "advancement.kattersstructures.witch_circle_description": "Entdecke einen mysteriösen Ritualort, an dem uralte Magie und Macht in der Luft liegen und ein paar Katzenhaare.",
     "advancement.kattersstructures.village_mesa_title": "Wild-West-Dorf",
     "advancement.kattersstructures.village_mesa_description": "Finde eine blühende Gemeinschaft im Schatten der Mesa, wo der Bogenschützen-Skill über Leben und Tod entscheidet.",
-    "advancement.kattersstructures.alcohol_poisoning_title": "One Beer too much?",
+    "advancement.kattersstructures.alcohol_poisoning_title": "Über'n Durst getrunken?",
     "advancement.kattersstructures.alcohol_poisoning_description": "You have drunk too much, and now you must live with the consequences.",
     "advancement.kattersstructures.village_birch_title": "Pilze unter uns!",
     "advancement.kattersstructures.village_birch_description": "Discover a quaint little village, where the houses grow like mushrooms!",
@@ -421,5 +421,6 @@
     "item.kattersstructures.spells.no_level": "You don't have enough Level to cast this",
     "advancement.kattersstructures.a_villager_statue_title": "Ancient Witness",
     "advancement.kattersstructures.a_villager_statue_description": "Discover a silent guardian of the land, a relic of a bygone era.",
-    "item.kattersstructures.wine": "Wine"
+    "item.kattersstructures.wine": "Wine",
+    "dialog.kattersstructures.main_menu.close": "Close"
 }

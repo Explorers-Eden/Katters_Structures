@@ -8,13 +8,13 @@
     "count": 1
   },
   "gives": {
-    "id": "minecraft:map",
+    "id": "minecraft:filled_map",
     "count": 1
   },
-  "given_item_modifiers": [
+  "given_item_modifier": [
     {
       "type": "minecraft:exploration_map",
-      "destination": "kattersstructures:dungeon",
+      "destination": "#kattersstructures:dungeon",
       "decoration": "minecraft:target_x",
       "zoom": 1,
       "skip_existing_chunks": true,

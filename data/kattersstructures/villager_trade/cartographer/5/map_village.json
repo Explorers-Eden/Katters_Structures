@@ -8,10 +8,10 @@
     "count": 1
   },
   "gives": {
-    "id": "minecraft:map",
+    "id": "minecraft:filled_map",
     "count": 1
   },
-  "given_item_modifiers": [
+  "given_item_modifier": [
     {
       "type": "minecraft:exploration_map",
       "destination": "kattersstructures:village_birch",

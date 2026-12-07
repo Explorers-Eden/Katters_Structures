@@ -16,7 +16,6 @@
     }
   },
   "legacy_random_source": true,
-  "default_block": "minecraft:sandstone",
   "default_fluid": {
     "id": "minecraft:water",
     "properties": {
@@ -65,9 +64,19 @@
         "type": "minecraft:mul",
         "left": 0.6,
         "right": {
-          "type": "minecraft:interpolated",
-          "cell_size_xz": 4,
-          "cell_size_y": 8,
+          "type": "minecraft:upscale",
+          "x": {
+            "cell_size": 4,
+            "mode": "interpolate_linear"
+          },
+          "y": {
+            "cell_size": 8,
+            "mode": "interpolate_linear"
+          },
+          "z": {
+            "cell_size": 4,
+            "mode": "interpolate_linear"
+          },
           "input": {
             "type": "minecraft:blend_density",
             "input": {
@@ -250,6 +259,10 @@
             "result_state": "minecraft:sand"
           }
         }
+      },
+      {
+        "type": "minecraft:block",
+        "result_state": "minecraft:sandstone"
       }
     ]
   }

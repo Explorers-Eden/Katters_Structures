@@ -1,6 +1,7 @@
 {
 	"pack": {
-		"pack_format": 55,
+		"max_format": 104.0,
+		"min_format": 104.0,
 		"description": [
 			{
 				"text": "Katters Structures (Resource Pack)",
@@ -14,10 +15,6 @@
 				"text": "Katter 21",
 				"color": "aqua"
 			}
-		],
-		"supported_formats": {
-			"min_inclusive": 1,
-			"max_inclusive": 1000
-		}
+		]
 	}
 }

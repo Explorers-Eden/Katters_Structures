@@ -44,7 +44,7 @@
 									"consume_seconds": 9999
 								},
 								"minecraft:damage_resistant": {
-									"types": "#kattersstructures:is_fire"
+									"types": ["minecraft:campfire","minecraft:fireball","minecraft:hot_floor","minecraft:in_fire","minecraft:lava","minecraft:lightning_bolt","minecraft:on_fire","minecraft:unattributed_fireball"]
 								}
 							}
 						},

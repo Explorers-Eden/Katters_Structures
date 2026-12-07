@@ -34,4 +34,4 @@ execute in minecraft:the_end positioned 0.0 0.0 0.0 run kill @e[type=minecraft:a
 execute unless data storage kattersstructures:gamerule settings run function kattersstructures:gamerules/default_values
 
 ##set data pack version
-data modify storage eden:datapack kattersstructures.version set value "2.8"
+data modify storage eden:datapack kattersstructures.version set value "3.0"

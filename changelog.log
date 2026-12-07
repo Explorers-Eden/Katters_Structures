@@ -1,6 +1,6 @@
-# Minecraft Version(s): 26.3
+# Minecraft Version(s): 26.4
 ## Changes:
-- The boss arrow defense only checks projectiles near a loaded Arachne or Tenkū instead of every projectile in the world every tick
+- Updated to Minecraft 26.4
+- Farmers now sell Cake for 1 Emerald instead of 3, same as in vanilla
 
 ## Fixes:
-- Tenkū's explosion attack and the Rusta's Random Totem anvil effect summoned their TNT and falling anvils with the block format of older versions, which 26.3 no longer reads (the server log filled with "Serialization errors")
